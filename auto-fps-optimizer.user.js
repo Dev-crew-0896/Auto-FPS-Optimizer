@@ -3,11 +3,11 @@
 // @namespace    https://github.com/kai-the-coder
 // @version      0.0.4
 // @description  Detects page FPS and applies invisible rendering optimizations when the frame rate drops.
-// @author       kai-the-coder
-// @copyright    2026 kai-the-coder
+// @author       dev-crew
+// @copyright    2026 dev-crew
 // @license      AGPL-3.0-only
-// @homepageURL  https://github.com/kai-the-coder
-// @supportURL   https://github.com/kai-the-coder
+// @homepageURL  https://github.com/Dev-crew-0896
+// @supportURL   https://github.com/Dev-crew-0896
 // @match        *://*/*
 // @run-at       document-idle
 // @noframes
